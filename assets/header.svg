@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 256" width="880" height="256" role="img" aria-labelledby="title desc">
+  <title id="title">Stephano Centeno — Perfil de GitHub</title>
+  <desc id="desc">Egresado y Bachiller en Ingeniería de Sistemas e Informática (UTP, 2026). Enfoque en Backend y APIs, automatización con Python y seguridad en Linux con Auditd.</desc>
+
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="50%" stop-color="#101620" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+
+    <linearGradient id="top-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0" />
+      <stop offset="22%" stop-color="#58A6FF" stop-opacity="0.85" />
+      <stop offset="55%" stop-color="#3FB950" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#3FB950" stop-opacity="0" />
+    </linearGradient>
+
+    <radialGradient id="glow-blue" cx="78%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#1F6FEB" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#1F6FEB" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-green" cx="18%" cy="88%" r="36%">
+      <stop offset="0%" stop-color="#238636" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#238636" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="dot-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#30363D" opacity="0.55" />
+    </pattern>
+
+    <clipPath id="frame-clip">
+      <rect x="1" y="1" width="878" height="254" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-clip)">
+    
+    <rect x="0" y="0" width="880" height="256" fill="url(#bg-grad)" />
+    <rect x="0" y="44" width="880" height="212" fill="url(#dot-grid)" />
+    <rect x="0" y="0" width="880" height="256" fill="url(#glow-blue)" />
+    <rect x="0" y="0" width="880" height="256" fill="url(#glow-green)" />
+
+    
+    <rect x="0" y="0" width="880" height="2.5" fill="url(#top-accent)" />
+
+    
+    <line x1="0" y1="44" x2="880" y2="44" stroke="#21262D" stroke-width="1" />
+    <rect x="24" y="17" width="10" height="10" rx="2.5" fill="none" stroke="#58A6FF" stroke-width="1.2" />
+    <circle cx="29" cy="22" r="1.5" fill="#58A6FF" />
+    <text x="44" y="26" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, monospace" font-size="11.5">
+      <tspan fill="#E6EDF3" font-weight="600">stephcenteno</tspan>
+      <tspan fill="#484F58"> / </tspan>
+      <tspan fill="#8B949E">README.md</tspan>
+    </text>
+
+    
+    <rect x="636" y="11" width="218" height="22" rx="11" fill="#0F261A" stroke="#238636" stroke-width="1" stroke-opacity="0.7" />
+    <circle cx="652" cy="22" r="3.2" fill="#3FB950" />
+    <text x="664" y="25.5" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#3FB950">DISPONIBLE · JR / TRAINEE</text>
+
+    
+    <text x="36" y="90" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#58A6FF">ING. DE SISTEMAS E INFORMÁTICA · UTP 2026</text>
+
+    <text x="36" y="138" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.8" fill="#F0F6FC">Stephano Centeno</text>
+
+    <text x="36" y="169" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#8B949E">Egresado y Bachiller · En etapa de tesis de titulación</text>
+
+    
+    <g font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, monospace" font-size="11" fill="#C9D1D9">
+      <rect x="36" y="196" width="146" height="28" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <circle cx="52" cy="210" r="3" fill="#58A6FF" />
+      <text x="63" y="214">Backend &amp; APIs</text>
+
+      <rect x="192" y="196" width="160" height="28" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <circle cx="208" cy="210" r="3" fill="#D29922" />
+      <text x="219" y="214">Python Scripting</text>
+
+      <rect x="362" y="196" width="148" height="28" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <circle cx="378" cy="210" r="3" fill="#3FB950" />
+      <text x="389" y="214">Linux &amp; Auditd</text>
+    </g>
+
+    
+    <rect x="566" y="68" width="288" height="164" rx="10" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1" />
+    <text x="586" y="91" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.0" fill="#6E7681">ENFOQUE TÉCNICO</text>
+    <text x="834" y="91" text-anchor="end" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, monospace" font-size="9.5" fill="#484F58">PERÚ</text>
+    <line x1="586" y1="101" x2="834" y2="101" stroke="#21262D" stroke-width="1" />
+
+    
+    <line x1="598" y1="126" x2="598" y2="202" stroke="#30363D" stroke-width="1.2" />
+
+    
+    <circle cx="598" cy="126" r="4" fill="#0D1117" stroke="#58A6FF" stroke-width="1.8" />
+    <rect x="612" y="112" width="222" height="28" rx="6" fill="#0D1117" stroke="#21262D" stroke-width="1" />
+    <text x="625" y="130" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, monospace" font-size="10.5">
+      <tspan fill="#58A6FF" font-weight="600">01</tspan>
+      <tspan fill="#484F58"> · </tspan>
+      <tspan fill="#E6EDF3">Java · Node.js · SQL</tspan>
+    </text>
+
+    
+    <circle cx="598" cy="164" r="4" fill="#0D1117" stroke="#D29922" stroke-width="1.8" />
+    <rect x="612" y="150" width="222" height="28" rx="6" fill="#0D1117" stroke="#21262D" stroke-width="1" />
+    <text x="625" y="168" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, monospace" font-size="10.5">
+      <tspan fill="#D29922" font-weight="600">02</tspan>
+      <tspan fill="#484F58"> · </tspan>
+      <tspan fill="#E6EDF3">Python · CLI &amp; Scripts</tspan>
+    </text>
+
+    
+    <circle cx="598" cy="202" r="4" fill="#0D1117" stroke="#3FB950" stroke-width="1.8" />
+    <rect x="612" y="188" width="222" height="28" rx="6" fill="#0D1117" stroke="#21262D" stroke-width="1" />
+    <text x="625" y="206" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, monospace" font-size="10.5">
+      <tspan fill="#3FB950" font-weight="600">03</tspan>
+      <tspan fill="#484F58"> · </tspan>
+      <tspan fill="#E6EDF3">Linux · Auditd · PRISMA</tspan>
+    </text>
+  </g>
+
+  
+  <rect x="1" y="1" width="878" height="254" rx="14" fill="none" stroke="#30363D" stroke-width="1.2" />
+</svg>
