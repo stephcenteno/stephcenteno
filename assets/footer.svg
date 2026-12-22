@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 48" width="880" height="48" role="img" aria-label="Pie de perfil de Stephano Centeno">
+  <rect x="1" y="1" width="878" height="46" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1" />
+  <circle cx="26" cy="24" r="3" fill="#3FB950" opacity="0.85" />
+  <text x="38" y="28" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, monospace" font-size="10.5" fill="#8B949E">Stephano Centeno · Perú · 2026</text>
+  <text x="854" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, monospace" font-size="10.5" fill="#58A6FF">github.com/stephcenteno</text>
+</svg>
