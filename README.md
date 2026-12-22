@@ -1,48 +1,126 @@
-# ¡Hola! Soy Stephano Centeno
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Stephano Centeno — Egresado y Bachiller en Ingeniería de Sistemas e Informática (UTP, 2026)" />
+</p>
 
-**Egresado y Bachiller en Ingeniería de Sistemas e Informática** por la **Universidad Tecnológica del Perú (UTP)** (2026), actualmente enfocado en el desarrollo de mi tesis de titulación. Me enfoco en desarrollo backend y APIs, automatización con Python y seguridad en entornos Linux.
+Soy **Stephano Centeno**, egresado y Bachiller en **Ingeniería de Sistemas e Informática** por la **Universidad Tecnológica del Perú (UTP)**. Mi perfil combina desarrollo backend y APIs REST, automatización y scripting con Python, y seguridad y gestión de vulnerabilidades en entornos Linux.
+
+Busco oportunidades **Junior / Trainee** en desarrollo backend, desarrollo de software o roles híbridos vinculados a sistemas y seguridad en Linux.
 
 ---
 
-### Sobre mí
-- **Formación:** Egresado y Bachiller en Ingeniería de Sistemas e Informática — UTP (2026) · En etapa de tesis
-- **Experiencia reciente:** Practicante de desarrollo web en **Microtech Service** (rediseño y mejora de sitio web en equipo)
-- **Intereses técnicos:** Desarrollo de APIs y servicios web, automatización con Python y seguridad en entornos Linux
-- **Idiomas:** Español (nativo) · Inglés (intermedio en progreso)
+### Trayectoria y contexto
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><code>FORMACIÓN ACADÉMICA</code></sub><br/>
+      <strong>Universidad Tecnológica del Perú (UTP)</strong><br/>
+      Egresado y Bachiller en Ingeniería de Sistemas e Informática (2026).
+    </td>
+    <td width="50%" valign="top">
+      <sub><code>EXPERIENCIA RECIENTE</code></sub><br/>
+      <strong>Microtech Service</strong> · Chimbote<br/>
+      Practicante de desarrollo web (setiembre – diciembre 2026). Rediseño y mejora en equipo del sitio web corporativo usando <strong>Hostinger Website Builder</strong>.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><code>INVESTIGACIÓN ACADÉMICA</code></sub><br/>
+      <strong>Seguridad proactiva en entornos Linux</strong><br/>
+      Gestión de vulnerabilidades mediante revisión sistemática bajo protocolo <strong>PRISMA</strong> (búsqueda en <strong>Scopus</strong>) y enfoque en auditoría con <strong>Auditd</strong>.
+    </td>
+    <td width="50%" valign="top">
+      <sub><code>DATOS OPERATIVOS</code></sub><br/>
+      <strong>Ubicación:</strong> Perú<br/>
+      <strong>Idiomas:</strong> Español (nativo) · Inglés (intermedio en progreso)<br/>
+      <strong>Entornos:</strong> Windows 11 y Linux
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### Stack técnico
 
-**Lenguajes y Backend**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
-
-**Frontend**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge)
-
-**Cloud, Sistemas y Herramientas**
-
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+<table>
+  <tr>
+    <td width="28%" valign="top"><strong>Lenguajes y Backend</strong></td>
+    <td>
+      <code>Java</code>&nbsp;
+      <code>Python</code>&nbsp;
+      <code>JavaScript</code>&nbsp;
+      <code>TypeScript</code>&nbsp;
+      <code>Node.js</code>&nbsp;
+      <code>SQL</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Frontend y Web</strong></td>
+    <td>
+      <code>HTML5</code>&nbsp;
+      <code>CSS3</code>&nbsp;
+      <code>Hostinger Website Builder</code>&nbsp;
+      <code>Canva</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Cloud, Sistemas y Seguridad</strong></td>
+    <td>
+      <code>Firebase</code>&nbsp;
+      <code>Google Cloud Platform (GCP)</code>&nbsp;
+      <code>Linux</code>&nbsp;
+      <code>Auditd</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Herramientas</strong></td>
+    <td>
+      <code>Git</code>&nbsp;
+      <code>GitHub</code>&nbsp;
+      <code>IntelliJ IDEA</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Investigación</strong></td>
+    <td>
+      <code>PRISMA</code>&nbsp;
+      <code>Scopus</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Entornos</strong></td>
+    <td>
+      <code>Windows 11</code>&nbsp;
+      <code>Linux</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### Proyectos destacados
-Actualmente estoy organizando, limpiando y documentando mis repositorios principales (APIs backend, aplicaciones web full-stack y utilidades en Python). Pronto verás aquí los enlaces a los proyectos fijados.
+### Repositorios
+
+Actualmente estoy haciendo una limpieza de mis repositorios para empezar a publicar nuevos proyectos a partir de **2027**.
 
 ---
 
-### GitHub
-- Perfil: [github.com/stephcenteno](https://github.com/stephcenteno)
+### Contacto
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <sub><code>CORREO</code></sub><br/>
+      <a href="mailto:stephanocenteno866@gmail.com">stephanocenteno866@gmail.com</a>
+    </td>
+    <td width="50%" align="center">
+      <sub><code>GITHUB</code></sub><br/>
+      <a href="https://github.com/stephcenteno">github.com/stephcenteno</a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Stephano Centeno · Perú · 2026 · github.com/stephcenteno" />
+</p>
